@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+/dist/
+# Local evaluation workspace, including private inputs and reader decisions.
+/evals/
+/samples/
+/profiles/
+*.local.md
+*.local.json
