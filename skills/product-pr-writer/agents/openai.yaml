@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product PR Writer"
+  short_description: "从客户任务出发，写产品发布稿、前瞻、客户案例和技术解读"
+  default_prompt: "请用 $product-pr-writer 根据材料写一篇面向客户的产品稿。选出最值得传播的变化，说明适用条件，另交内部核对记录。"

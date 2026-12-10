@@ -1,0 +1,4 @@
+interface:
+  display_name: "PM Humanizer"
+  short_description: "让人一遍读懂中文 PRD 和产品传播稿，保留条件、例外与未决项"
+  default_prompt: "请用 $pm-humanizer 按给定材料起草或改写中文 PRD，或起草、改写 Product PR。先写读者关心的变化，让条件和结果容易查找。保留业务原意，传播稿的内部记录另交。"
